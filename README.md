@@ -8,7 +8,6 @@ I am a dedicated and results-driven Front-End Developer with a passion for creat
 ### 🧐 More About Me:
 
 - 🇺🇦 I'm from Ukraine
-- 🔭 Currently working in **NuxGame**
 - 💬 Ask me about anything tech related, I am happy to help
 
 ### 🧠 Skills:
